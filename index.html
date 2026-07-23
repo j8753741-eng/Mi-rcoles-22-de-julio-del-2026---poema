@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>✦ CUANDO LA NOCHE APRENDE TU NOMBRE ✦</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:
+radial-gradient(circle at top,#25345d 0%,#111827 30%,#06070d 70%,#020204 100%);
+
+font-family:'Cormorant Garamond',serif;
+color:#f7f6f2;
+overflow-x:hidden;
+min-height:100vh;
+
+}
+
+/* Fondo de estrellas */
+
+body::before{
+
+content:"";
+position:fixed;
+inset:0;
+pointer-events:none;
+opacity:.55;
+
+background-image:
+
+radial-gradient(circle,#ffffff 1px,transparent 1.6px),
+radial-gradient(circle,#d8e8ff .9px,transparent 1.5px),
+radial-gradient(circle,#fff7d0 1.1px,transparent 1.7px);
+
+background-size:
+170px 170px,
+240px 240px,
+310px 310px;
+
+background-position:
+20px 40px,
+90px 120px,
+170px 30px;
+
+animation:twinkle 10s ease-in-out infinite;
+
+}
+
+@keyframes twinkle{
+
+50%{
+
+opacity:.82;
+
+}
+
+}
+
+.wrapper{
+
+max-width:950px;
+margin:auto;
+padding:80px 25px 120px;
+
+}
+
+.constellation{
+
+text-align:center;
+margin-bottom:45px;
+
+}
+
+.constellation span{
+
+display:inline-block;
+font-size:30px;
+color:#f8e7aa;
+margin:0 10px;
+animation:shine 3s ease-in-out infinite;
+
+}
+
+.constellation span:nth-child(2){
+
+animation-delay:1s;
+
+}
+
+.constellation span:nth-child(3){
+
+animation-delay:2s;
+
+}
+
+@keyframes shine{
+
+50%{
+
+transform:scale(1.3);
+opacity:.55;
+
+}
+
+}
+
+.title{
+
+font-family:'Cinzel',serif;
+font-size:34px;
+line-height:1.7;
+text-align:center;
+letter-spacing:2px;
+color:white;
+
+text-shadow:
+
+0 0 12px rgba(255,255,255,.25),
+0 0 30px rgba(188,214,255,.20);
+
+margin-bottom:18px;
+
+}
+
+.date{
+
+text-align:center;
+font-size:22px;
+letter-spacing:2px;
+color:#d6ddf6;
+margin-bottom:55px;
+
+}
+
+.poem{
+
+position:relative;
+
+background:rgba(255,255,255,.05);
+
+border:1px solid rgba(255,255,255,.10);
+
+border-radius:34px;
+
+padding:60px 42px;
+
+backdrop-filter:blur(10px);
+
+box-shadow:
+
+0 0 40px rgba(0,0,0,.35),
+0 0 35px rgba(150,170,255,.10);
+
+}
+
+.poem::before{
+
+content:"✦";
+
+position:absolute;
+
+top:-22px;
+left:50%;
+
+transform:translateX(-50%);
+
+font-size:34px;
+
+color:#ffe99a;
+
+background:#111827;
+
+padding:0 18px;
+
+}
+
+.nickname{
+
+font-family:'Cinzel',serif;
+font-size:26px;
+text-align:center;
+color:#fff3bf;
+margin-bottom:45px;
+letter-spacing:1px;
+
+}
+
+.verse{
+
+font-size:31px;
+line-height:2.15;
+text-align:center;
+margin:32px 0;
+color:#f8f8f8;
+
+}
+
+.break{
+
+margin:45px auto;
+width:130px;
+height:1px;
+background:linear-gradient(to right,
+transparent,
+rgba(255,255,255,.8),
+transparent);
+
+}
+
+.whisper{
+
+font-size:22px;
+letter-spacing:7px;
+text-align:center;
+color:#cfd9ff;
+margin:38px 0;
+
+}
+
+@media(max-width:768px){
+
+.wrapper{
+
+padding:55px 18px 90px;
+
+}
+
+.title{
+
+font-size:25px;
+
+}
+
+.date{
+
+font-size:17px;
+
+}
+
+.poem{
+
+padding:42px 22px;
+
+}
+
+.nickname{
+
+font-size:21px;
+
+}
+
+.verse{
+
+font-size:25px;
+line-height:1.95;
+
+}
+
+.whisper{
+
+font-size:17px;
+letter-spacing:4px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="wrapper">
+
+<div class="constellation">
+
+<span>✦</span>
+
+<span>✧</span>
+
+<span>✦</span>
+
+</div>
+
+<h1 class="title">
+
+✦ CUANDO LA NOCHE APRENDE TU NOMBRE,<br>
+
+HASTA LAS ESTRELLAS ME ENVIDIAN POR AMARTE ✦
+
+</h1>
+
+<div class="date">
+
+Miércoles 22 de julio del 2026 · Noche
+
+</div>
+
+<section class="poem">
+
+<div class="nickname">
+
+Mi eterno lucero de aurora
+
+</div>
+
+<p class="verse">
+
+Esta noche de miércoles 22 de julio del 2026, el cielo parece más inmenso que nunca, pero aun así no logra parecerse a lo que siento por ti.
+
+</p>
+
+<div class="break"></div>
+
+<p class="verse">
+
+Hay silencios que solamente existen para que el corazón pueda hablar, y el mío, cuando todo calla, solo pronuncia una verdad: nací para encontrarte, para elegirte y para amarte con una intensidad que no conoce descanso.
+
+</p>
+
+<div class="whisper">
+
+✦ ✧ ✦
+
+</div>
+
+<p class="verse">
+
+Eres el milagro que jamás pedí porque nunca imaginé que pudiera existir alguien como tú.
+
+</p>
+
+<p class="verse">
+
+Llegaste sin hacer ruido y, sin darte cuenta, transformaste cada rincón de mi vida.
+
+</p>
+
+<p class="verse">
+
+Desde entonces, mis días dejaron de medirse por el reloj; ahora se miden por cada instante que paso contigo, por cada sonrisa que provocas en mí, por cada recuerdo que construimos y por cada sueño que lleva tu nombre.
+
+</p>
+
+<div class="break"></div>
+
+<p class="verse">
+
+Hay noches en las que miro el cielo buscando estrellas, pero termino encontrándote a ti en cada una de ellas.
+
+</p>
+
+<p class="verse">
+
+Porque ninguna brilla tanto como tus ojos cuando sonríes.
+
+</p>
+
+<p class="verse">
+
+Ninguna ilumina mi alma como lo hace tu presencia.
+
+</p>
+
+<p class="verse">
+
+Ninguna tiene el poder de devolverme la calma con solo existir.
+
+</p>
+
+<div class="whisper">
+
+✧ ✦ ✧
+
+</div>
+
+<p class="verse">
+
+Si el universo me preguntara cuál ha sido la obra más perfecta que ha creado, respondería sin dudarlo:
+
+</p>
+
+<p class="verse">
+
+<b>Tú.</b>
+
+</p>
+
+<p class="verse">
+
+Porque eres la mujer que convirtió mis miedos en valentía, mis dudas en esperanza y mis heridas en motivos para creer otra vez en el amor.
+
+</p>
+
+<p class="verse">
+
+Eres quien llegó cuando mi corazón aún no sabía que le hacía falta alguien para sentirse completo.
+
+</p>
+
+<div class="break"></div>
+
+<p class="verse">
+
+Y ahora comprendo que todo lo vivido antes de conocerte solo era el camino que debía recorrer para llegar hasta ti.
+
+</p>
+
+<p class="verse">
+
+Quisiera abrazarte esta noche con tanta fuerza que el tiempo olvidara seguir avanzando.
+
+</p>
+
+<p class="verse">
+
+Quisiera esconderte entre mis brazos y prometerle al mundo entero que jamás permitiré que la tristeza robe el brillo de tus ojos.
+
+</p>
+
+<p class="verse">
+
+Quisiera besar tu frente lentamente mientras cierro los ojos y agradezco, una y otra vez, por el privilegio inmenso de poder llamarte mi amor.
+
+</p>
+
+<div class="whisper">
+
+✦ Continúa en la Parte 2… ✦
+
+</div>
+
+</section>
+
+  </div>
+
+        <div class="break"></div>
+
+        <p class="verse">
+            Porque amarte no es una costumbre.
+        </p>
+
+        <p class="verse">
+            Es una necesidad.
+        </p>
+
+        <p class="verse">
+            Es el lugar donde mi corazón descansa.
+        </p>
+
+        <p class="verse">
+            Es la paz que siempre estuve buscando.
+        </p>
+
+        <p class="verse">
+            Es la certeza de que, incluso si todo cambiara a nuestro alrededor,
+            siempre volvería a elegir el mismo camino si al final de él estuvieras tú.
+        </p>
+
+        <div class="whisper">
+            ✧ ✦ ✧
+        </div>
+
+        <p class="verse">
+            Hay personas que hablan de almas gemelas como si fueran un mito.
+        </p>
+
+        <p class="verse">
+            Yo solo sonrío.
+        </p>
+
+        <p class="verse">
+            Porque te conocí.
+        </p>
+
+        <p class="verse">
+            Y desde entonces entendí que hay encuentros que no ocurren por casualidad;
+            ocurren porque el destino también tiene un corazón capaz de enamorarse de las historias más sinceras.
+        </p>
+
+        <div class="break"></div>
+
+        <p class="verse">
+            Esta noche quisiera decirte que te amo,
+            pero esas cuatro palabras se quedan pequeñas frente a todo lo que siento.
+        </p>
+
+        <p class="verse">
+            Yo no solo te amo.
+        </p>
+
+        <p class="verse">
+            Te admiro.
+        </p>
+
+        <p class="verse">
+            Te extraño incluso cuando acabamos de despedirnos.
+        </p>
+
+        <p class="verse">
+            Te pienso en medio de cualquier conversación.
+        </p>
+
+        <p class="verse">
+            Te llevo conmigo cuando camino,
+            cuando estudio,
+            cuando sonrío,
+            cuando cierro los ojos antes de dormir.
+        </p>
+
+        <p class="verse">
+            Eres ese pensamiento bonito que nunca se cansa de regresar.
+        </p>
+
+        <div class="whisper">
+            ✦ ✧ ✦
+        </div>
+
+        <p class="verse">
+            Si pudiera escribir cada motivo por el que te amo,
+            necesitaría un océano convertido en tinta
+            y un cielo entero transformado en papel.
+        </p>
+
+        <p class="verse">
+            Y aun así,
+            sentiría que faltan palabras para describir lo extraordinaria que eres.
+        </p>
+
+        <div class="break"></div>
+
+        <p class="verse">
+            Porque no amo solamente tu sonrisa.
+        </p>
+
+        <p class="verse">
+            Amo la manera en que haces más bonito el mundo sin darte cuenta.
+        </p>
+
+        <p class="verse">
+            Amo tu ternura.
+        </p>
+
+        <p class="verse">
+            Tu fuerza.
+        </p>
+
+        <p class="verse">
+            Tus sueños.
+        </p>
+
+        <p class="verse">
+            Tus imperfecciones.
+        </p>
+
+        <p class="verse">
+            Tus silencios.
+        </p>
+
+        <p class="verse">
+            Incluso esos pequeños detalles que quizá tú nunca has considerado especiales,
+            pero que para mí son tesoros imposibles de reemplazar.
+        </p>
+
+        <div class="whisper">
+            ✧ ✦ ✧
+        </div>
+
+        <p class="verse">
+            Prometo seguir enamorándote incluso cuando pasen los meses,
+            los años y las estaciones.
+        </p>
+
+        <p class="verse">
+            Prometo seguir buscándote con la misma ilusión
+            con la que un niño contempla el primer amanecer.
+        </p>
+
+        <p class="verse">
+            Prometo no dejar de recordarte nunca lo inmensamente valiosa que eres.
+        </p>
+
+        <p class="verse">
+            Y cuando la vida se vuelva difícil,
+            cuando aparezcan tormentas o días grises,
+            quiero ser ese refugio donde puedas descansar el corazón sin miedo,
+            sabiendo que siempre encontrarás mis brazos abiertos para ti.
+        </p>
+
+        <div class="whisper">
+            ✦ Continúa en la Parte 3… ✦
+  </div>
+
+        <div class="break"></div>
+
+        <p class="verse">
+            Porque mi lugar favorito no existe en un mapa.
+        </p>
+
+        <p class="verse">
+            Existe donde estés tú.
+        </p>
+
+        <div class="whisper">
+            ✦ ✧ ✦
+        </div>
+
+        <p class="verse">
+            Esta noche, mientras la luna observa desde lo alto y el viento acaricia el
+            silencio, cierro los ojos para imaginar que estamos juntos mirando el mismo
+            cielo.
+        </p>
+
+        <p class="verse">
+            Tal vez las estrellas no sepan nuestros nombres.
+        </p>
+
+        <p class="verse">
+            Pero estoy seguro de que reconocen esta forma tan intensa con la que te amo.
+        </p>
+
+        <p class="verse">
+            Porque un amor como el nuestro no necesita hacer ruido para ser inmenso.
+        </p>
+
+        <p class="verse">
+            Solo necesita dos corazones que nunca dejen de elegirse.
+        </p>
+
+        <div class="break"></div>
+
+        <p class="verse">
+            Y el mío...
+        </p>
+
+        <p class="verse">
+            El mío te elige hoy.
+        </p>
+
+        <p class="verse">
+            Te elegirá mañana.
+        </p>
+
+        <p class="verse">
+            Y seguirá haciéndolo en cada amanecer que tenga la fortuna de vivir.
+        </p>
+
+        <div class="whisper">
+            ✧ ✦ ✧
+        </div>
+
+        <p class="verse">
+            Porque, mi eterno lucero de aurora,
+            si alguna vez el universo me concediera un único deseo para toda la eternidad,
+            no pediría riquezas,
+            ni tiempo infinito,
+            ni otro destino.
+        </p>
+
+        <p class="verse">
+            Solo pediría volver a encontrarte.
+        </p>
+
+        <p class="verse">
+            Volver a enamorarme de ti.
+        </p>
+
+        <p class="verse">
+            Volver a sostener tu mano.
+        </p>
+
+        <p class="verse">
+            Y volver a susurrarte,
+            una vez más,
+            con toda la fuerza de mi alma.
+        </p>
+
+        <div class="break"></div>
+
+        <p class="verse" style="
+            font-size:34px;
+            color:#fff5c4;
+            text-shadow:0 0 18px rgba(255,238,170,.35);
+            margin-top:45px;
+            margin-bottom:15px;
+        ">
+            Te amo con un amor tan inmenso,
+            tan profundo y tan infinito,
+            que ni todas las noches del universo alcanzarían
+            para contarte cuánto significas para mí.
+        </p>
+
+        <div style="
+            margin:70px auto 15px;
+            width:180px;
+            height:180px;
+            border:1px solid rgba(255,255,255,.12);
+            border-radius:50%;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            background:radial-gradient(circle,
+            rgba(255,255,255,.08),
+            transparent);
+            box-shadow:
+            0 0 35px rgba(180,200,255,.15),
+            inset 0 0 30px rgba(255,255,255,.05);
+        ">
+
+            <div style="
+                font-size:55px;
+                color:#ffe79a;
+                text-shadow:0 0 18px rgba(255,230,150,.5);
+            ">
+                ✦
+            </div>
+
+        </div>
+
+        <p style="
+            text-align:center;
+            font-family:'Cinzel',serif;
+            letter-spacing:4px;
+            color:#dfe7ff;
+            font-size:15px;
+            margin-top:25px;
+            text-transform:uppercase;
+        ">
+            Bajo el mismo cielo, siempre hacia ti
+        </p>
+
+    </section>
+
+</div>
+
+</body>
+</html>
